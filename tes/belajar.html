@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Open Recruitment Panitia PKKMB 2024</title>
+    
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+
+    <style>
+        body {
+            font-family: 'Poppins', sans-serif;
+            /* Background Gradient Modern */
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            padding: 40px 0;
+        }
+
+        .card-registration {
+            border: none;
+            border-radius: 20px;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+            overflow: hidden;
+        }
+
+        .card-header-custom {
+            background-color: #fff;
+            padding: 30px;
+            text-align: center;
+            border-bottom: 2px solid #f0f0f0;
+        }
+
+        .card-header-custom h2 {
+            color: #4a4a4a;
+            font-weight: 600;
+            margin-bottom: 5px;
+        }
+
+        .card-header-custom p {
+            color: #888;
+            margin: 0;
+        }
+
+        .form-label {
+            font-weight: 500;
+            color: #555;
+        }
+
+        .btn-submit {
+            background: linear-gradient(to right, #667eea, #764ba2);
+            border: none;
+            padding: 12px;
+            font-weight: 600;
+            letter-spacing: 1px;
+            transition: transform 0.2s;
+        }
+
+        .btn-submit:hover {
+            transform: scale(1.02);
+            box-shadow: 0 5px 15px rgba(118, 75, 162, 0.4);
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <div class="row justify-content-center">
+        <div class="col-lg-8 col-md-10">
+            <div class="card card-registration">
+                
+                <div class="card-header-custom">
+                    <img src="" alt="" class="mb-3 rounded-circle">
+                    <h2>Open Recruitment</h2>
+                    <p>Panitia PKKMB GEMPITA Tahun 2026</p>
+                </div>
+
+                <div class="card-body p-5">
+                    <form action="data_oprec.php" method="POST" class="needs-validation" novalidate>
+                        
+                        <div class="row mb-3">
+                            <div class="col-md-6">
+                                <label for="nama" class="form-label">Nama Lengkap</label>
+                                <input type="text" class="form-control" id="nama" name="nama" placeholder="Masukkan nama lengkap" required>
+                                <div class="invalid-feedback">Nama wajib diisi.</div>
+                            </div>
+                            <div class="col-md-6">
+                                <label for="nim" class="form-label">NIM</label>
+                                <input type="number" class="form-control" id="nim" name="nim" placeholder="Contoh: 220101..." required>
+                                <div class="invalid-feedback">NIM wajib diisi.</div>
+                            </div>
+                        </div>
+
+                        <div class="row mb-3">
+                            <div class="col-md-6">
+                                <label for="jurusan" class="form-label">Program Studi</label>
+                                <select class="form-select" id="prodi" name="prodi" required>
+                                    <option value="" selected disabled>Pilih Program Studi...</option>
+                                    <option value="Teknik Informatika">Teknik Informatika</option>
+                                    <option value="Manajemen Informatika">Manajemen Informatika</option>
+                                    <option value="Teknik Komputer">Teknik Komputer</option>
+                                    <option value="Teknik Rekayasa Komputer">Teknik Rekayasa Komputer</option>
+                                    <option value="Mesin Otomotif">Mesin Otomotif</option>
+                                    <option value="Teknik Energi Terbarukan">Teknik Energi Terbarukan</option>
+                                </select>
+                                <div class="invalid-feedback">Silakan pilih program studi.</div>
+                            </div>
+                            <div class="col-md-6">
+                                <label for="angkatan" class="form-label">Angkatan</label>
+                                <select class="form-select" id="angkatan" name="angkatan" required>
+                                    <option value="" selected disabled>Pilih Tahun...</option>
+                                    <option value="2023">2023</option>
+                                    <option value="2024">2024</option>
+                                    <option value="2025">2025</option>
+                                </select>
+                            </div>
+                        </div>
+
+                        <hr class="my-4">
+
+                        <div class="mb-3">
+                            <label for="divisi" class="form-label">Pilihan Divisi</label>
+                            <select class="form-select" id="divisi" name="divisi" required>
+                                <option value="" selected disabled>Pilih Divisi yang diinginkan...</option>
+                                <option value="Acara">Divisi Acara (Event)</option>
+                                <option value="Humas">Divisi Humas & Publikasi</option>
+                                <option value="Perlengkapan">Divisi Perlengkapan</option>
+                                <option value="Keamanan">Divisi Keamanan</option>
+                                <option value="Medis">Divisi Kesehatan / Medis</option>
+                                <option value="Konsumsi">Divisi Konsumsi</option>
+                            </select>
+                            <div class="form-text">Pilihlah divisi sesuai minat dan kemampuanmu.</div>
+                        </div>
+
+                        <div class="mb-4">
+                            <label for="alasan" class="form-label">Alasan Bergabung</label>
+                            <textarea class="form-control" name="alasan" rows="3" placeholder="Jelaskan alasan dan motivasi kamu..." required></textarea>
+                        </div>
+
+                        <div class="d-grid gap-2">
+                            <button type="submit" id="simpan" name="simpan" class="btn btn-primary btn-submit text-white">Kirim Pendaftaran</button>
+                        </div>
+
+                    </form>
+                </div>
+            </div>
+            
+            <div class="text-center mt-3 text-white-50">
+                <small>&copy; 2025 BEM Politeknik Negeri jember. All rights reserved</small>
+            </div>
+        </div>
+    </div>
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+
+<!-- <script>
+    (function () {
+        'use strict'
+        var forms = document.querySelectorAll('.needs-validation')
+        Array.prototype.slice.call(forms)
+            .forEach(function (form) {
+                form.addEventListener('submit', function (event) {
+                    if (!form.checkValidity()) {
+                        event.preventDefault()
+                        event.stopPropagation()
+                    } else {
+                        // Hanya untuk demo (karena belum ada backend PHP)
+                        event.preventDefault(); 
+                        alert("Pendaftaran Berhasil Dikirim! (Demo)");
+                    }
+                    form.classList.add('was-validated')
+                }, false)
+            })
+    })()
+    
+</script> -->
+
+</body>
+</html>
